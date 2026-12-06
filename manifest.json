@@ -1,0 +1,11 @@
+{
+  "name": "ICE Finance",
+  "short_name": "ICE Finance",
+  "description": "Finanças pessoais, mercados e aprendizagem financeira.",
+  "lang": "pt-PT",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090d14",
+  "theme_color": "#090d14"
+}
