@@ -28,3 +28,11 @@
 .asset-actions{display:flex;gap:18px;margin-top:8px}
 .import-label{display:inline-block;margin:12px 0;cursor:pointer}
 @media(max-width:420px){.balance-row{grid-template-columns:1fr 1fr}.balance-row strong{grid-column:2;text-align:right}.balance-row input{grid-column:2}.balance-row label{grid-row:span 2}}
+
+/* ICE Finance v0.4 — Wise product tracking */
+.balance-row-wide{grid-template-columns:minmax(62px,.7fr) minmax(100px,1fr) auto;gap:8px 10px;padding:13px 0}
+.balance-row-wide .meta-label{font-size:10px;color:var(--muted);align-self:center}
+.balance-row-wide select,.balance-row-wide input[data-initial],.balance-row-wide input[data-current]{width:100%;min-width:0;padding:9px;border-radius:8px;border:1px solid var(--line);background:#09111c;color:var(--text);font:inherit;font-size:12px}
+.balance-row-wide select{grid-column:2 / 4}
+.balance-row-wide input[data-initial],.balance-row-wide input[data-current]{grid-column:2 / 4}
+@media(max-width:420px){.balance-row-wide{grid-template-columns:1fr 1fr}.balance-row-wide label:first-child{grid-column:1}.balance-row-wide input[data-balance]{grid-column:2}.balance-row-wide strong{grid-column:2}.balance-row-wide .meta-label{grid-column:1}.balance-row-wide select,.balance-row-wide input[data-initial],.balance-row-wide input[data-current]{grid-column:2}}
