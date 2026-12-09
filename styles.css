@@ -36,3 +36,23 @@
 .balance-row-wide select{grid-column:2 / 4}
 .balance-row-wide input[data-initial],.balance-row-wide input[data-current]{grid-column:2 / 4}
 @media(max-width:420px){.balance-row-wide{grid-template-columns:1fr 1fr}.balance-row-wide label:first-child{grid-column:1}.balance-row-wide input[data-balance]{grid-column:2}.balance-row-wide strong{grid-column:2}.balance-row-wide .meta-label{grid-column:1}.balance-row-wide select,.balance-row-wide input[data-initial],.balance-row-wide input[data-current]{grid-column:2}}
+
+/* ICE Finance v0.5 — Evolution module */
+.evo-card{padding:16px;margin:14px 0;background:linear-gradient(145deg,#121c29,#0e151f);border:1px solid var(--line);border-radius:14px}
+.evo-result{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.evo-rate,.evo-signal{padding:12px;background:var(--surface2);border:1px solid var(--line);border-radius:10px;min-width:0}
+.evo-rate small,.evo-signal span{display:block;color:var(--muted);font-size:10px}
+.evo-rate strong{display:block;font-size:16px;margin-top:5px;overflow-wrap:anywhere}
+.evo-signal{grid-column:1/-1}
+.evo-signal strong{font-size:25px;display:block}
+.evo-signal b{display:block;font-size:12px;margin-top:5px}
+.evo-summary{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.evo-summary>div{padding:10px;background:var(--surface2);border:1px solid var(--line);border-radius:9px;min-width:0}
+.evo-summary small,.evo-row small{display:block;color:var(--muted);font-size:10px}
+.evo-summary strong{display:block;font-size:14px;margin-top:4px;overflow-wrap:anywhere}
+.evo-table-head,.evo-row{display:grid;grid-template-columns:.7fr 1.15fr 1fr;gap:8px;align-items:center}
+.evo-table-head{padding:10px 0;color:var(--muted);font-size:10px;border-bottom:1px solid var(--line)}
+.evo-row{padding:11px 0;border-bottom:1px solid var(--line)}
+.evo-row>div:last-child{text-align:right}
+.evo-row strong{font-size:12px;display:block;overflow-wrap:anywhere}
+@media(max-width:420px){.evo-summary{grid-template-columns:1fr 1fr}.evo-summary>div:last-child{grid-column:1/-1}.evo-card{padding:12px}.evo-row{grid-template-columns:.65fr 1.1fr 1fr;gap:5px}.evo-row strong{font-size:11px}}
