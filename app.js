@@ -1,4 +1,4 @@
-/* ICE Finance v0.4 — local-first personal finance workspace */
+/* ICE Finance v0.6 — safer FX data and Wise quote preview */
 const CURRENCIES={EUR:"Euro",USD:"Dólar americano",AED:"Dirham dos Emirados",BRL:"Real brasileiro",GBP:"Libra esterlina",JPY:"Iene japonês",CHF:"Franco suíço",CAD:"Dólar canadiano",AUD:"Dólar australiano",CNY:"Yuan chinês",SGD:"Dólar de Singapura",NOK:"Coroa norueguesa",SEK:"Coroa sueca",NZD:"Dólar neozelandês",MXN:"Peso mexicano",PLN:"Zloti polaco"};
 const DEMO={EUR:1,USD:1.08,AED:3.97,BRL:6.25,GBP:.86,JPY:161.2,CHF:.94,CAD:1.48,AUD:1.65,CNY:7.82,SGD:1.45,NOK:11.7,SEK:11.2,NZD:1.78,MXN:18.4,PLN:4.3};
 const EVOLUTION_CODES=["EUR","USD","BRL","GBP","JPY","CHF","CAD","AUD","CNY","SGD","NOK","SEK","NZD","MXN","PLN"];
