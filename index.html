@@ -23,12 +23,6 @@
       </section>
 
       <section class="section-heading"><div><p class="eyebrow">VISÃO GERAL</p><h2>Painel principal</h2></div><span class="demo-tag">CARTEIRA LOCAL</span></section>
-      <section class="stats-grid">
-        <article class="stat-card"><span class="stat-label">Património registado</span><strong id="netWorth">0,00 €</strong><small>Moedas e investimentos</small></article>
-        <article class="stat-card"><span class="stat-label">Total investido</span><strong id="invested">0,00 €</strong><small>Registos manuais</small></article>
-        <article class="stat-card"><span class="stat-label">Resultado</span><strong id="profit">0,00 €</strong><small>Resultado não realizado</small></article>
-      </section>
-
       <section class="content-grid">
         <article class="panel market-panel">
           <div class="panel-heading"><div><p class="eyebrow">MERCADOS</p><h3>Radar de moedas</h3></div><span class="live-dot">● DEMO</span></div>
@@ -37,10 +31,11 @@
           <p class="fine-print">Taxas ilustrativas para testar a interface. Não são cotações em tempo real.</p>
           <button class="text-button" data-view="currencies">Abrir conversor <span>↗</span></button>
         </article>
-        <article class="panel portfolio-panel">
-          <div class="panel-heading"><div><p class="eyebrow">ACOMPANHAMENTO</p><h3>A tua carteira</h3></div><span class="panel-icon">◈</span></div>
-          <div class="empty-state" id="portfolioPreview"><div class="empty-icon">＋</div><strong>A carteira começa contigo</strong><p>Adiciona manualmente um ETF ou uma ação para acompanhares o teu investimento.</p></div>
-          <button class="primary-button" data-view="portfolio">＋ Registar investimento</button>
+        <article class="panel movement-panel">
+          <div class="panel-heading"><div><p class="eyebrow">MERCADO</p><h3>Subidas e descidas</h3></div><span class="demo-tag" id="movementDate">DIÁRIO</span></div>
+          <p class="fine-print">Variação das taxas face ao dia anterior, com EUR como referência.</p>
+          <div id="movementChart" class="movement-chart"><p class="notice">A carregar cotações…</p></div>
+          <button class="text-button" data-view="currencies">Ver todas as moedas <span>↗</span></button>
         </article>
       </section>
 
