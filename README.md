@@ -2,6 +2,12 @@
 
 Aplicação pessoal de finanças, investimentos e aprendizagem financeira.
 
+## Versão 0.8
+- Painel inicial simplificado: removidos os cartões-resumo redundantes da carteira e dos investimentos.
+- Novo gráfico de subidas e descidas diárias das moedas face ao dia anterior.
+- Indicadores percentuais de variação positiva/negativa na lista de moedas.
+- Actualização do service worker para evitar servir indefinidamente o HTML antigo.
+
 ## Versão 0.6
 - Módulo **Evolution** com comparação de pares cambiais.
 - Indicador de variação de 1% ou mais na direcção da conversão.
