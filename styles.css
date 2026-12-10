@@ -56,3 +56,6 @@
 .evo-row>div:last-child{text-align:right}
 .evo-row strong{font-size:12px;display:block;overflow-wrap:anywhere}
 @media(max-width:420px){.evo-summary{grid-template-columns:1fr 1fr}.evo-summary>div:last-child{grid-column:1/-1}.evo-card{padding:12px}.evo-row{grid-template-columns:.65fr 1.1fr 1fr;gap:5px}.evo-row strong{font-size:11px}}
+
+/* v0.8 — compact dashboard and daily FX movement chart */
+.content-grid{grid-template-columns:1fr 1fr}.movement-panel{min-width:0}.movement-row{display:grid;grid-template-columns:42px 1fr 68px;gap:9px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:11px}.movement-row>b{text-align:right;font-variant-numeric:tabular-nums}.movement-track{height:7px;background:#ffffff10;border-radius:20px;overflow:hidden}.movement-track i{display:block;height:100%;border-radius:20px}.movement-track i.up{background:var(--green)}.movement-track i.down{background:var(--red)}.currency-row b{font-size:9px;margin-left:4px;white-space:nowrap}@media(max-width:700px){.content-grid{grid-template-columns:1fr}.movement-panel{padding:17px}}
