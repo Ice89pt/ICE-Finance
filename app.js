@@ -110,7 +110,6 @@ function cardDomainView(){
  const pokemonCount=items.filter(c=>c.series==='Pokémon').length;
  const dragonCount=items.filter(c=>c.series==='Dragon Ball').length;
  const rarityCount=new Set(items.map(c=>String(c.rarity||'').trim()).filter(Boolean)).size;
- const latest=items.filter(c=>c.createdAt).sort((a,b)=>String(b.createdAt).localeCompare(String(a.createdAt))).slice(0,3);
  const query=(document.getElementById('cardSearch')?.value||'').trim().toLocaleLowerCase('pt-PT');
  const series=document.getElementById('cardSeriesFilter')?.value||'Todas';
  const sort=document.getElementById('cardSort')?.value||'recent';
