@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "project": "ICE WORLD",
+  "module": "Card Domain",
+  "collection": "Dragon Ball",
+  "note": "Inventário de recursos. As imagens são mantidas como originais; apenas itens classificados como individual-card podem ser semeados como cartas. Não dividir composições automaticamente.",
+  "artwork": [
+    {
+      "id": "source-artwork-01",
+      "path": "assets/artwork/source_generations/source_artwork_01.png",
+      "role": "individual-card",
+      "suggestedCard": {
+        "character": "Chronoa",
+        "rarity": "SSR",
+        "status": "provisional-visual-identification"
+      }
+    },
+    {
+      "id": "source-artwork-02",
+      "path": "assets/artwork/source_generations/source_artwork_02.png",
+      "role": "individual-card",
+      "suggestedCard": {
+        "character": "Chi-Chi",
+        "rarity": "SSR",
+        "status": "provisional-visual-identification"
+      }
+    },
+    {
+      "id": "source-artwork-03",
+      "path": "assets/artwork/source_generations/source_artwork_03.png",
+      "role": "individual-card",
+      "suggestedCard": {
+        "character": "Android 18",
+        "rarity": "LR",
+        "status": "provisional-visual-identification"
+      }
+    },
+    {
+      "id": "source-artwork-04",
+      "path": "assets/artwork/source_generations/source_artwork_04.png",
+      "role": "individual-card",
+      "suggestedCard": {
+        "character": "Vados",
+        "rarity": "SSR",
+        "status": "provisional-visual-identification"
+      }
+    },
+    {
+      "id": "source-artwork-05",
+      "path": "assets/artwork/source_generations/source_artwork_05.png",
+      "role": "gallery-composition",
+      "description": "Composition or interface artwork; preserve as a single gallery item"
+    },
+    {
+      "id": "source-artwork-06",
+      "path": "assets/artwork/source_generations/source_artwork_06.png",
+      "role": "individual-card",
+      "suggestedCard": {
+        "character": "Android 18",
+        "rarity": "LR",
+        "status": "provisional-visual-identification"
+      }
+    },
+    {
+      "id": "source-artwork-07",
+      "path": "assets/artwork/source_generations/source_artwork_07.png",
+      "role": "branding",
+      "description": "Branding artwork"
+    },
+    {
+      "id": "source-artwork-08",
+      "path": "assets/artwork/source_generations/source_artwork_08.png",
+      "role": "gallery-composition",
+      "description": "Composition or interface artwork; preserve as a single gallery item"
+    },
+    {
+      "id": "source-artwork-09",
+      "path": "assets/artwork/source_generations/source_artwork_09.png",
+      "role": "branding",
+      "description": "Branding artwork"
+    },
+    {
+      "id": "source-artwork-10",
+      "path": "assets/artwork/source_generations/source_artwork_10.png",
+      "role": "individual-card",
+      "suggestedCard": {
+        "character": "Bulma",
+        "rarity": "SSR",
+        "status": "provisional-visual-identification"
+      }
+    },
+    {
+      "id": "source-artwork-11",
+      "path": "assets/artwork/source_generations/source_artwork_11.png",
+      "role": "gallery-composition",
+      "description": "Composition or interface artwork; preserve as a single gallery item"
+    },
+    {
+      "id": "source-artwork-12",
+      "path": "assets/artwork/source_generations/source_artwork_12.png",
+      "role": "gallery-composition",
+      "description": "Composition or interface artwork; preserve as a single gallery item"
+    },
+    {
+      "id": "source-artwork-13",
+      "path": "assets/artwork/source_generations/source_artwork_13.png",
+      "role": "gallery-composition",
+      "description": "Composition or interface artwork; preserve as a single gallery item"
+    },
+    {
+      "id": "source-artwork-14",
+      "path": "assets/artwork/source_generations/source_artwork_14.png",
+      "role": "gallery-composition",
+      "description": "Composition or interface artwork; preserve as a single gallery item"
+    },
+    {
+      "id": "source-artwork-15",
+      "path": "assets/artwork/source_generations/source_artwork_15.png",
+      "role": "gallery-composition",
+      "description": "Composition or interface artwork; preserve as a single gallery item"
+    },
+    {
+      "id": "source-artwork-16",
+      "path": "assets/artwork/source_generations/source_artwork_16.png",
+      "role": "gallery-composition",
+      "description": "Composition or interface artwork; preserve as a single gallery item"
+    }
+  ],
+  "animations": [
+    {
+      "character": "Goku",
+      "path": "assets/animations/dragonball_z_genderbend/goku_female_alternative.gif",
+      "format": "gif",
+      "frames": 8
+    },
+    {
+      "character": "Vegeta",
+      "path": "assets/animations/dragonball_z_genderbend/vegeta_female_alternative.gif",
+      "format": "gif",
+      "frames": 8
+    },
+    {
+      "character": "Gohan",
+      "path": "assets/animations/dragonball_z_genderbend/gohan_female_alternative.gif",
+      "format": "gif",
+      "frames": 8
+    },
+    {
+      "character": "Trunks",
+      "path": "assets/animations/dragonball_z_genderbend/trunks_female_alternative.gif",
+      "format": "gif",
+      "frames": 8
+    },
+    {
+      "character": "Piccolo",
+      "path": "assets/animations/dragonball_z_genderbend/piccolo_female_alternative.gif",
+      "format": "gif",
+      "frames": 8
+    },
+    {
+      "character": "Kuririn",
+      "path": "assets/animations/dragonball_z_genderbend/kuririn_female_alternative.gif",
+      "format": "gif",
+      "frames": 8
+    },
+    {
+      "character": "Yamcha",
+      "path": "assets/animations/dragonball_z_genderbend/yamcha_female_alternative.gif",
+      "format": "gif",
+      "frames": 8
+    },
+    {
+      "character": "Tenshinhan",
+      "path": "assets/animations/dragonball_z_genderbend/tenshinhan_female_alternative.gif",
+      "format": "gif",
+      "frames": 8
+    }
+  ]
+}
