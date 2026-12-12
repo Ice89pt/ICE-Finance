@@ -83,3 +83,23 @@ body.ice-world{background:radial-gradient(ellipse at 82% 0%,#3a2050 0,transparen
 .gallery-lightbox>p{margin:0;color:#fff;text-align:center;font-size:13px}
 .gallery-lightbox-close{position:absolute;top:14px;right:18px;width:42px;height:42px;border:1px solid #ffffff55;border-radius:50%;background:#241b2f;color:#fff;font-size:28px;line-height:1;cursor:pointer}
 body.gallery-preview-open{overflow:hidden}
+
+.academy-progress{padding:14px;margin:16px 0 18px;border:1px solid var(--line);border-radius:13px;background:var(--surface2)}
+.academy-progress-top{display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:12px}
+.academy-progress-top span,.academy-progress small{color:var(--muted);font-size:10px}
+.academy-progress-track{height:8px;margin:10px 0 7px;border-radius:20px;background:#ffffff16;overflow:hidden}
+.academy-progress-track i{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#bd8ce8,#e5c27a);transition:width .2s}
+.academy-lesson{padding:15px;margin:12px 0;border:1px solid var(--line);border-radius:13px;background:var(--surface2)}
+.academy-lesson.is-complete{border-color:#9cce9b66}
+.academy-lesson-head{display:flex;align-items:center;gap:10px}
+.academy-number{display:grid;place-items:center;flex:0 0 30px;height:30px;border-radius:50%;background:#d2a7ff20;color:#e5c27a;font-weight:800}
+.academy-lesson-head>div{display:grid;gap:3px;flex:1}
+.academy-lesson-head small{color:var(--muted);font-size:9px;text-transform:uppercase;letter-spacing:.08em}
+.academy-lesson-head strong{font-size:13px}
+.academy-state{font-size:9px;color:var(--muted);white-space:nowrap}
+.academy-lesson>p,.academy-example p,.academy-question p{font-size:11px;line-height:1.6;color:var(--muted)}
+.academy-example,.academy-question{padding:11px;margin:10px 0;border-radius:10px;background:#ffffff08}
+.academy-example strong,.academy-question strong{font-size:10px;color:#e5c27a}
+.academy-example p,.academy-question p{margin:5px 0 0}
+.academy-lesson button{margin-top:5px}
+@media(max-width:420px){.academy-state{font-size:8px}.academy-lesson{padding:12px}}
