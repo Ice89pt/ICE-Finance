@@ -1,0 +1,27 @@
+name: ICE WORLD validation
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, ice-world-unification]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Validate JavaScript syntax
+        run: node --check app.js
+      - name: Validate PWA manifest
+        run: node -e "const m=require('./manifest.json'); if(m.name!=='ICE WORLD'||m.display!=='standalone'||!Array.isArray(m.icons)||!m.icons.length) process.exit(1)"
+      - name: Check core app files
+        run: |
+          test -s index.html
+          test -s app.js
+          test -s styles.css
+          test -s sw.js
+          grep -q 'ice-finance-v03-data' app.js
+          grep -q 'RADAR_CODES' app.js
+          grep -q 'Card Domain' index.html
