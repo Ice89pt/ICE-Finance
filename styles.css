@@ -103,3 +103,12 @@ body.gallery-preview-open{overflow:hidden}
 .academy-example p,.academy-question p{margin:5px 0 0}
 .academy-lesson button{margin-top:5px}
 @media(max-width:420px){.academy-state{font-size:8px}.academy-lesson{padding:12px}}
+
+.collection-insights{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:15px 0}
+.collection-stat{display:flex;flex-direction:column;gap:4px;min-width:0;padding:11px 9px;border:1px solid var(--line);border-radius:12px;background:var(--surface2)}
+.collection-stat small{font-size:8px;line-height:1.35;letter-spacing:.07em;color:var(--muted);font-weight:800}
+.collection-stat strong{font-size:23px;line-height:1.1;color:var(--text);font-variant-numeric:tabular-nums}
+.collection-stat span{font-size:9px;color:var(--muted)}
+.collection-stat.collection-total{border-color:#d2a7ff66;background:linear-gradient(145deg,#392448,#21182e)}
+.collection-stat.collection-total strong{color:#e5c27a}
+@media(max-width:520px){.collection-insights{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.collection-stat{padding:10px}.collection-stat strong{font-size:21px}}
