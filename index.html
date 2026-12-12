@@ -2,56 +2,49 @@
 <html lang="pt-PT">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090d14">
-  <meta name="description" content="ICE Finance — finanças pessoais, mercados e aprendizagem financeira.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#100b19">
+  <link rel="icon" type="image/png" sizes="512x512" href="./assets/branding/ICE_CARD_DOMAIN_icon_512.png">
+  <link rel="apple-touch-icon" href="./assets/branding/ICE_CARD_DOMAIN_icon_512.png">
+  <meta name="description" content="ICE WORLD — finanças, coleções e galeria num só universo.">
   <link rel="manifest" href="./manifest.json">
   <link rel="stylesheet" href="./styles.css">
-  <title>ICE Finance</title>
+  <title>ICE WORLD</title>
 </head>
-<body>
+<body class="ice-world">
   <div class="app-shell">
     <header class="topbar">
-      <a class="brand" href="#" aria-label="ICE Finance início"><span class="brand-mark">I</span><span>ICE <b>FINANCE</b></span></a>
-      <div class="top-actions"><span class="privacy"><i></i> PRIVADO</span><button class="icon-button" id="themeToggle" aria-label="Alternar tema">◐</button></div>
+      <a class="brand" href="#" aria-label="ICE WORLD início"><img class="brand-icon" src="./assets/branding/ICE_CARD_DOMAIN_icon_512.png" alt="" width="38" height="38"><span>ICE <b>WORLD</b><small>FINANCE · CARD DOMAIN</small></span></a>
+      <div class="top-actions"><span class="privacy"><i></i> LOCAL</span><button class="icon-button" id="themeToggle" aria-label="Alternar tema">◐</button></div>
     </header>
-
     <main>
-      <section class="hero">
-        <div><p class="eyebrow">O TEU CENTRO FINANCEIRO</p><h1>Clareza hoje.<br><em>Liberdade amanhã.</em></h1><p class="hero-copy">Acompanha, aprende e toma decisões com mais confiança.</p></div>
-        <div class="hero-orbit" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit-core">ICE<span>€</span></div></div>
+      <section class="hero world-hero">
+        <div class="hero-copy-wrap"><p class="eyebrow">ONE WORLD · TWO UNIVERSES</p><h1>O teu mundo.<br><em>As tuas conquistas.</em></h1><p class="hero-copy">Finanças, coleções e imagens reunidas num único espaço.</p><div class="hero-actions"><button class="primary-button" data-view="cards">Explorar Card Domain <span>↗</span></button><button class="outline-button" data-view="currencies">Abrir Finance</button></div></div>
+        <div class="hero-orbit" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit-core">ICE<span>✦</span></div><i class="orbit-star star-a">✧</i><i class="orbit-star star-b">✦</i></div>
       </section>
-
-      <section class="section-heading"><div><p class="eyebrow">VISÃO GERAL</p><h2>Painel principal</h2></div><span class="demo-tag">CARTEIRA LOCAL</span></section>
+      <section class="section-heading"><div><p class="eyebrow">O TEU ESPAÇO</p><h2>Escolhe o teu universo</h2></div><span class="demo-tag">ICE WORLD</span></section>
+      <section class="world-modules">
+        <button class="world-module finance-module" data-view="currencies"><span class="module-icon">◈</span><span class="module-kicker">FINANCE</span><strong>ICE Finance</strong><small>Conversor · Forex Lab · Evolution · Carteira</small><b>Entrar <span>↗</span></b></button>
+        <button class="world-module cards-module" data-view="cards"><span class="module-icon">✧</span><span class="module-kicker">COLLECT</span><strong>Card Domain</strong><small>Dragon Ball · Pokémon · Coleções</small><b>Entrar <span>↗</span></b></button>
+        <button class="world-module gallery-module" data-view="gallery"><span class="module-icon">▧</span><span class="module-kicker">VISUAL</span><strong>Galeria</strong><small>Imagens · Referências · Inspiração</small><b>Entrar <span>↗</span></b></button>
+        <button class="world-module academy-module" data-view="academy"><span class="module-icon">✳</span><span class="module-kicker">LEARN</span><strong>ICE Academy</strong><small>Aprendizagem financeira ao teu ritmo</small><b>Entrar <span>↗</span></b></button>
+      </section>
+      <section class="section-heading"><div><p class="eyebrow">FINANCE · EUR BASE</p><h2>Radar de moedas</h2></div><button class="text-button" data-view="currencies">Abrir conversor ↗</button></section>
       <section class="content-grid">
-        <article class="panel market-panel">
-          <div class="panel-heading"><div><p class="eyebrow">MERCADOS</p><h3>Radar de moedas</h3></div><span class="live-dot">● DEMO</span></div>
-          <div class="currency-feature"><div><span class="currency-code">EUR</span><span class="currency-name">Euro · moeda-base</span></div><strong>1,00 €</strong></div>
-          <div class="currency-list" id="currencyList"></div>
-          <p class="fine-print">Taxas ilustrativas para testar a interface. Não são cotações em tempo real.</p>
-          <button class="text-button" data-view="currencies">Abrir conversor <span>↗</span></button>
-        </article>
-        <article class="panel movement-panel">
-          <div class="panel-heading"><div><p class="eyebrow">MERCADO</p><h3>Subidas e descidas</h3></div><span class="demo-tag" id="movementDate">DIÁRIO</span></div>
-          <p class="fine-print">Variação das taxas face ao dia anterior, com EUR como referência.</p>
-          <div id="movementChart" class="movement-chart"><p class="notice">A carregar cotações…</p></div>
-          <button class="text-button" data-view="currencies">Ver todas as moedas <span>↗</span></button>
-        </article>
+        <article class="panel market-panel"><div class="panel-heading"><div><p class="eyebrow">MERCADOS</p><h3>Moedas acompanhadas</h3></div><span class="live-dot">● FX</span></div><div class="currency-feature"><div><span class="currency-code">EUR</span><span class="currency-name">Euro · moeda-base</span></div><strong>1,00 €</strong></div><div class="currency-list" id="currencyList"></div><p class="fine-print">Taxas de referência; confirma sempre a taxa executável e os custos no fornecedor.</p></article>
+        <article class="panel movement-panel"><div class="panel-heading"><div><p class="eyebrow">MERCADO</p><h3>Variações diárias</h3></div><span class="demo-tag" id="movementDate">DIÁRIO</span></div><div id="movementChart" class="movement-chart"><p class="notice">A carregar cotações…</p></div><button class="text-button" data-view="evolution">Abrir Evolution ↗</button></article>
       </section>
-
-      <section class="learning-banner"><div class="learning-symbol">✳</div><div><p class="eyebrow">ICE ACADEMY</p><h3>Aprender antes de investir.</h3><p>Conceitos simples, exercícios e progresso ao teu ritmo.</p></div><button class="outline-button" data-view="academy">Começar a aprender <span>→</span></button></section>
-      <footer><span>ICE FINANCE <b>v0.8</b></span><span>Dados locais · sem ligação bancária.</span></footer>
+      <footer><span>ICE WORLD <b>v1.0 · UNIFICATION PREVIEW</b></span><span>Dados locais · sem ligação bancária.</span></footer>
     </main>
-
     <nav class="bottom-nav" aria-label="Navegação principal">
       <button class="nav-item active" data-view="home"><span>⌂</span>Início</button>
-      <button class="nav-item" data-view="currencies"><span>◎</span>Moedas</button>
+      <button class="nav-item" data-view="currencies"><span>◎</span>Finance</button>
       <button class="nav-item" data-view="evolution"><span>↗</span>Evolution</button>
-      <button class="nav-item" data-view="portfolio"><span>◈</span>Carteira</button>
-      <button class="nav-item" data-view="academy"><span>✳</span>Academia</button>
+      <button class="nav-item" data-view="cards"><span>✧</span>Cartas</button>
+      <button class="nav-item" data-view="gallery"><span>▧</span>Galeria</button>
     </nav>
   </div>
-  <dialog id="viewDialog" class="view-dialog"><div class="dialog-top"><span class="eyebrow">ICE FINANCE</span><button class="icon-button" id="closeDialog" aria-label="Fechar">×</button></div><div id="dialogContent"></div></dialog>
+  <dialog id="viewDialog" class="view-dialog"><div class="dialog-top"><span class="eyebrow">ICE WORLD</span><button class="icon-button" id="closeDialog" aria-label="Fechar">×</button></div><div id="dialogContent"></div></dialog>
   <script src="./app.js"></script>
 </body>
 </html>

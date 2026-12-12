@@ -1,23 +1,26 @@
-# ICE-Finance
+# ICE WORLD
 
-Aplicação pessoal de finanças, investimentos e aprendizagem financeira.
+Aplicação unificada de finanças pessoais, acompanhamento cambial, coleções e galeria.
 
-## Versão 0.8
-- Painel inicial simplificado: removidos os cartões-resumo redundantes da carteira e dos investimentos.
-- Novo gráfico de subidas e descidas diárias das moedas face ao dia anterior.
-- Indicadores percentuais de variação positiva/negativa na lista de moedas.
-- Actualização do service worker para evitar servir indefinidamente o HTML antigo.
+## Preview de unificação v1.0
+- Identidade ICE WORLD com tema escuro roxo e dourado.
+- Dashboard com atalhos para Finance, Card Domain, Galeria e Academy.
+- Mantidos os módulos financeiros existentes: conversor, taxas de referência, Wise manual, saldos, carteira, histórico, Evolution e Academy.
+- Novo Card Domain para registos de cartas Dragon Ball e Pokémon.
+- Nova Galeria para guardar URLs de imagens e legendas.
+- Dados financeiros existentes continuam associados à chave local original `ice-finance-v03-data`; os dados de cartas e galeria usam estruturas próprias.
+- PWA atualizada com nome ICE WORLD.
 
-## Versão 0.6
-- Módulo **Evolution** com comparação de pares cambiais.
-- Indicador de variação de 1% ou mais na direcção da conversão.
-- Estimativa configurável de custos (spread + comissão).
-- Simulação virtual independente de 100 € por moeda estrangeira.
-- Resultado cambial não realizado claramente identificado.
-- Documentação da arquitectura partilhada com o ICE Forex Lab em [docs/ICE-Evolution-Shared-Module.md](docs/ICE-Evolution-Shared-Module.md).
-- Campos sem cotação deixam de apresentar valores fictícios de 0 €.
-- Pré-visualização de simulação Wise por par e montante, com alternativa manual se a consulta directa falhar.
-- Separação entre taxas BCE de referência e simulações indicativas da Wise.
+## Validação automática
+O GitHub Actions executa verificações básicas em cada push e pull request:
+- Sintaxe JavaScript de `app.js`.
+- Estrutura essencial do manifesto PWA.
+- Presença dos ficheiros centrais e da chave de armazenamento financeiro original.
 
-## Estado técnico
-A aplicação usa armazenamento local no dispositivo e taxas de referência diárias via Frankfurter/BCE. A actualização horária em servidor, sincronização entre dispositivos e notificações push ainda exigem backend e alojamento. Não existe ligação automática aos saldos Wise/Revolut nem execução de conversões.
+## Limitações conhecidas
+- O Card Domain é, nesta fase, um catálogo manual.
+- A Galeria guarda URLs; não faz upload de imagens.
+- Os ficheiros binários de arte e o ícone oficial ainda têm de ser adicionados ao repositório para aparecerem no preview publicado.
+- Ainda falta teste visual em Android, validação funcional completa e preparação de APK/Capacitor.
+- Não existe sincronização cloud nem ligação automática à Wise/Revolut.
+- As taxas de demonstração/fallback não devem ser interpretadas como cotações em tempo real.

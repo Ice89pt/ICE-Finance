@@ -1,11 +1,19 @@
 {
-  "name": "ICE Finance",
-  "short_name": "ICE Finance",
-  "description": "Finanças pessoais, mercados e aprendizagem financeira.",
+  "name": "ICE WORLD",
+  "short_name": "ICE WORLD",
+  "description": "Finanças, coleções e galeria num só universo.",
   "lang": "pt-PT",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#090d14",
-  "theme_color": "#090d14"
+  "background_color": "#100b19",
+  "theme_color": "#100b19",
+  "icons": [
+    {
+      "src": "./assets/branding/ICE_CARD_DOMAIN_icon_512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
 }
