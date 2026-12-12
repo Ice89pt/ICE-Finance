@@ -115,3 +115,12 @@ body.gallery-preview-open{overflow:hidden}
 
 .nav-item{font-size:9px}
 .nav-item span{font-size:20px}
+
+.card-details{margin:8px 0;border-top:1px solid var(--line);padding-top:7px}
+.card-details summary{cursor:pointer;color:#d2a7ff;font-size:10px;font-weight:700;list-style-position:inside}
+.card-detail-fields{display:grid;gap:8px;padding:10px 0 2px}
+.card-detail-fields label{display:grid;gap:4px;color:var(--muted);font-size:9px}
+.card-detail-fields input,.card-detail-fields textarea{width:100%;min-width:0;padding:8px;border:1px solid var(--line);border-radius:8px;background:#120d1b;color:var(--text);font:inherit;font-size:10px;box-sizing:border-box}
+.card-detail-fields textarea{resize:vertical;line-height:1.45}
+.card-detail-save{font-size:9px;color:#9cce9b}
+.collectible-card{min-width:0}
