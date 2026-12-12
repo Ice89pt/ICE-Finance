@@ -102,7 +102,6 @@ function installImageFallbacks(root){
  root.querySelectorAll('img').forEach(img=>{
   const fallback=()=>{const box=document.createElement('div');box.className='image-unavailable';box.textContent='Imagem ainda não disponível';box.setAttribute('role','img');box.setAttribute('aria-label',img.alt||'Imagem indisponível');img.replaceWith(box);};
   img.addEventListener('error',fallback,{once:true});
-  if(img.complete&&img.naturalWidth===0)fallback();
  });
 }
 
