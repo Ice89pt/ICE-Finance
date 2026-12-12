@@ -8,12 +8,5 @@
   "display": "standalone",
   "background_color": "#100b19",
   "theme_color": "#100b19",
-  "icons": [
-    {
-      "src": "./assets/branding/ICE_CARD_DOMAIN_icon_512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
-    }
-  ]
+  "icons": []
 }
