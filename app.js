@@ -98,15 +98,25 @@ if(!db.gallerySeedVersion){
   if(!db.gallery.some(g=>g.seededAssets)) db.gallery.push(...GALLERY_ASSET_SEED,...GIF_ASSET_SEED);
   db.gallerySeedVersion=1;save();
 }
+function installImageFallbacks(root){
+ root.querySelectorAll('img').forEach(img=>{
+  const fallback=()=>{const box=document.createElement('div');box.className='image-unavailable';box.textContent='Imagem ainda não disponível';box.setAttribute('role','img');box.setAttribute('aria-label',img.alt||'Imagem indisponível');img.replaceWith(box);};
+  img.addEventListener('error',fallback,{once:true});
+  if(img.complete&&img.naturalWidth===0)fallback();
+ });
+}
+
 function cardDomainView(){
  const items=db.cardDomain;
  content.innerHTML='<p class="eyebrow">ICE WORLD · CARD DOMAIN</p><h2>O teu arquivo de cartas</h2><p class="notice">Começamos com Dragon Ball e Pokémon. Guarda os teus registos localmente; os dados financeiros existentes permanecem separados e intactos.</p><div class="collection-switch"><span class="collection-pill">🐉 Dragon Ball</span><span class="collection-pill">⚡ Pokémon</span></div><div class="card-add-form"><div class="field"><label>Nome da carta / Pokémon</label><input id="cardName" maxlength="80" placeholder="Ex.: Charizard ex"></div><div class="form-row"><div class="field"><label>Universo</label><select id="cardSeries"><option>Pokémon</option><option>Dragon Ball</option></select></div><div class="field"><label>Raridade / notas</label><input id="cardRarity" maxlength="60" placeholder="Shiny, Secret Rare…"></div></div><div class="field"><label>Imagem (URL opcional)</label><input id="cardImage" type="url" placeholder="https://…"></div><button class="primary-button" id="addCard">Adicionar à coleção</button></div><div class="section-heading compact-heading"><h3>As minhas cartas</h3><span class="demo-tag">'+items.length+' registos</span></div><div class="card-domain-grid">'+(items.length?items.map((c,i)=>'<article class="collectible-card">'+(c.image?'<img src="'+safe(c.image)+'" alt="'+safe(c.name)+'" loading="lazy">':'<div class="card-placeholder"><span>'+(c.series==='Pokémon'?'⚡':'🐉')+'</span><small>'+safe(c.series)+'</small></div>')+'<div class="collectible-info"><strong>'+safe(c.name)+'</strong><small>'+safe(c.series)+' · '+safe(c.rarity||'Sem raridade indicada')+'</small><button class="text-button" data-remove-card="'+i+'">Remover</button></div></article>').join(''):'<div class="empty-collection"><span>✦</span><strong>A coleção começa aqui</strong><p>Adiciona a primeira carta para construir o teu arquivo.</p></div>')+'</div>';
+ installImageFallbacks(content);
  document.getElementById('addCard').onclick=()=>{const name=document.getElementById('cardName').value.trim();if(!name){alert('Indica o nome da carta.');return;}const image=document.getElementById('cardImage').value.trim();if(image&&!/^https?:\/\//i.test(image)){alert('A imagem tem de usar um endereço http ou https.');return;}db.cardDomain.push({name,series:document.getElementById('cardSeries').value,rarity:document.getElementById('cardRarity').value.trim(),image,createdAt:new Date().toISOString()});save();cardDomainView();};
  document.querySelectorAll('[data-remove-card]').forEach(b=>b.onclick=()=>{db.cardDomain.splice(Number(b.dataset.removeCard),1);save();cardDomainView();});
 }
 function galleryView(){
  const items=db.gallery;
  content.innerHTML='<p class="eyebrow">ICE WORLD · GALERIA</p><h2>A tua galeria visual</h2><p class="notice">Guarda referências visuais através de imagens alojadas online. A galeria guarda os endereços no dispositivo; não faz upload de ficheiros.</p><div class="card-add-form"><div class="field"><label>Endereço da imagem</label><input id="galleryUrl" type="url" placeholder="https://…"></div><div class="field"><label>Legenda</label><input id="galleryCaption" maxlength="80" placeholder="Ex.: Ice — visual principal"></div><button class="primary-button" id="addGalleryImage">Adicionar imagem</button></div><div class="gallery-grid">'+(items.length?items.map((g,i)=>'<figure class="gallery-tile"><img src="'+safe(g.url)+'" alt="'+safe(g.caption||'Imagem da galeria')+'" loading="lazy"><figcaption>'+safe(g.caption||'Sem legenda')+'<button class="text-button" data-remove-gallery="'+i+'">Remover</button></figcaption></figure>').join(''):'<div class="empty-collection"><span>▧</span><strong>A galeria está vazia</strong><p>Adiciona imagens para criar o teu espaço visual.</p></div>')+'</div>';
+ installImageFallbacks(content);
  document.getElementById('addGalleryImage').onclick=()=>{const url=document.getElementById('galleryUrl').value.trim();if(!/^https?:\/\//i.test(url)){alert('Introduz um endereço de imagem http ou https.');return;}db.gallery.push({url,caption:document.getElementById('galleryCaption').value.trim(),createdAt:new Date().toISOString()});save();galleryView();};
  document.querySelectorAll('[data-remove-gallery]').forEach(b=>b.onclick=()=>{db.gallery.splice(Number(b.dataset.removeGallery),1);save();galleryView();});
 }
