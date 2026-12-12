@@ -88,9 +88,16 @@ const CARD_DOMAIN_SEED=[
 const GALLERY_ASSET_SEED=Array.from({length:16},(_,i)=>({url:'./assets/artwork/source_generations/source_artwork_'+String(i+1).padStart(2,'0')+'.png',caption:'Artwork original '+String(i+1).padStart(2,'0'),seededAssets:true}));
 const GIF_ASSET_SEED=['goku','vegeta','gohan','trunks','piccolo','kuririn','yamcha','tenshinhan'].map(n=>({url:'./assets/animations/dragonball_z_genderbend/'+n+'_female_alternative.gif',caption:n+' · GIF animado',seededAssets:true}));
 db.cardDomain=db.cardDomain||[]; db.gallery=db.gallery||[];
-if(!db.cardDomain.length) db.cardDomain=CARD_DOMAIN_SEED.map(c=>({...c,seeded:true,createdAt:new Date().toISOString()}));
-// Seed the starter gallery only once: deleting a seeded item must remain permanent after reload.
-if(!db.gallerySeedVersion){db.gallery.push(...GALLERY_ASSET_SEED,...GIF_ASSET_SEED);db.gallerySeedVersion=1;save();}
+// Seed starter cards once; deleting the starter collection must remain permanent after reload.
+if(!db.cardDomainSeedVersion){
+  if(!db.cardDomain.some(c=>c.seeded)) db.cardDomain.push(...CARD_DOMAIN_SEED.map(c=>({...c,seeded:true,createdAt:new Date().toISOString()})));
+  db.cardDomainSeedVersion=1;save();
+}
+// Seed the starter gallery once; preserve existing seeded items and any user removals.
+if(!db.gallerySeedVersion){
+  if(!db.gallery.some(g=>g.seededAssets)) db.gallery.push(...GALLERY_ASSET_SEED,...GIF_ASSET_SEED);
+  db.gallerySeedVersion=1;save();
+}
 function cardDomainView(){
  const items=db.cardDomain;
  content.innerHTML='<p class="eyebrow">ICE WORLD · CARD DOMAIN</p><h2>O teu arquivo de cartas</h2><p class="notice">Começamos com Dragon Ball e Pokémon. Guarda os teus registos localmente; os dados financeiros existentes permanecem separados e intactos.</p><div class="collection-switch"><span class="collection-pill">🐉 Dragon Ball</span><span class="collection-pill">⚡ Pokémon</span></div><div class="card-add-form"><div class="field"><label>Nome da carta / Pokémon</label><input id="cardName" maxlength="80" placeholder="Ex.: Charizard ex"></div><div class="form-row"><div class="field"><label>Universo</label><select id="cardSeries"><option>Pokémon</option><option>Dragon Ball</option></select></div><div class="field"><label>Raridade / notas</label><input id="cardRarity" maxlength="60" placeholder="Shiny, Secret Rare…"></div></div><div class="field"><label>Imagem (URL opcional)</label><input id="cardImage" type="url" placeholder="https://…"></div><button class="primary-button" id="addCard">Adicionar à coleção</button></div><div class="section-heading compact-heading"><h3>As minhas cartas</h3><span class="demo-tag">'+items.length+' registos</span></div><div class="card-domain-grid">'+(items.length?items.map((c,i)=>'<article class="collectible-card">'+(c.image?'<img src="'+safe(c.image)+'" alt="'+safe(c.name)+'" loading="lazy">':'<div class="card-placeholder"><span>'+(c.series==='Pokémon'?'⚡':'🐉')+'</span><small>'+safe(c.series)+'</small></div>')+'<div class="collectible-info"><strong>'+safe(c.name)+'</strong><small>'+safe(c.series)+' · '+safe(c.rarity||'Sem raridade indicada')+'</small><button class="text-button" data-remove-card="'+i+'">Remover</button></div></article>').join(''):'<div class="empty-collection"><span>✦</span><strong>A coleção começa aqui</strong><p>Adiciona a primeira carta para construir o teu arquivo.</p></div>')+'</div>';
