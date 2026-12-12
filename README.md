@@ -1,23 +1,22 @@
-# ICE-Finance
+# ICE WORLD
 
-Aplicação pessoal de finanças, investimentos e aprendizagem financeira.
+Aplicação unificada de finanças pessoais, acompanhamento cambial, coleções e galeria.
 
-## Versão 0.8
-- Painel inicial simplificado: removidos os cartões-resumo redundantes da carteira e dos investimentos.
-- Novo gráfico de subidas e descidas diárias das moedas face ao dia anterior.
-- Indicadores percentuais de variação positiva/negativa na lista de moedas.
-- Actualização do service worker para evitar servir indefinidamente o HTML antigo.
+## Preview de unificação v1.0
+- Identidade ICE WORLD com tema escuro roxo e dourado.
+- Dashboard com atalhos para Finance, Card Domain, Galeria e Academy.
+- Mantidos os módulos financeiros existentes: conversor, taxas de referência, Wise manual, saldos, carteira, histórico, Evolution e Academy.
+- Novo Card Domain para registos de cartas Dragon Ball e Pokémon.
+- Nova Galeria para guardar URLs de imagens e legendas.
+- Dados de cartas e galeria guardados no mesmo armazenamento local da aplicação, em chaves próprias; os registos financeiros existentes são preservados.
+- PWA atualizada com nome ICE WORLD e cache independente.
 
-## Versão 0.6
-- Módulo **Evolution** com comparação de pares cambiais.
-- Indicador de variação de 1% ou mais na direcção da conversão.
-- Estimativa configurável de custos (spread + comissão).
-- Simulação virtual independente de 100 € por moeda estrangeira.
-- Resultado cambial não realizado claramente identificado.
-- Documentação da arquitectura partilhada com o ICE Forex Lab em [docs/ICE-Evolution-Shared-Module.md](docs/ICE-Evolution-Shared-Module.md).
-- Campos sem cotação deixam de apresentar valores fictícios de 0 €.
-- Pré-visualização de simulação Wise por par e montante, com alternativa manual se a consulta directa falhar.
-- Separação entre taxas BCE de referência e simulações indicativas da Wise.
+## Limitações desta fase
+- Card Domain é um catálogo manual inicial; ainda não tem reconhecimento automático de cartas, preços de mercado ou importação de coleções.
+- A Galeria guarda endereços de imagens online; não faz upload nem armazena ficheiros locais.
+- Os dados continuam locais ao dispositivo/browser e não sincronizam entre dispositivos.
+- As cotações continuam a ser taxas de referência diárias; atualização horária em servidor e backend ficam para uma fase posterior.
+- Não existe ligação automática a contas Wise/Revolut nem execução de conversões.
 
-## Estado técnico
-A aplicação usa armazenamento local no dispositivo e taxas de referência diárias via Frankfurter/BCE. A actualização horária em servidor, sincronização entre dispositivos e notificações push ainda exigem backend e alojamento. Não existe ligação automática aos saldos Wise/Revolut nem execução de conversões.
+## Instalação
+A aplicação é uma PWA. Publica a branch de preview num alojamento HTTPS para instalar pelo navegador. A geração de APK Android com Capacitor é uma etapa posterior, depois dos testes em dispositivos.
