@@ -124,3 +124,6 @@ body.gallery-preview-open{overflow:hidden}
 .card-detail-fields textarea{resize:vertical;line-height:1.45}
 .card-detail-save{font-size:9px;color:#9cce9b}
 .collectible-card{min-width:0}
+
+#exportCards{font-size:9px;padding:8px 10px;white-space:nowrap}
+.section-heading:has(#exportCards){align-items:center;gap:8px;flex-wrap:wrap}
